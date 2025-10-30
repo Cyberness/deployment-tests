@@ -383,6 +383,7 @@ Read-After-Write Consistency:
 Cleanup Phase: Removing test objects... DONE
 
 Total Duration: 374.053s
+
 ```
 
 ## AWS Credentials
